@@ -1,1 +1,1 @@
-console.log ('nurmuxamat ')
+console.log ('nurmuxamat xusanov')
